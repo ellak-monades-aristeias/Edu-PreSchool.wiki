@@ -1,1 +1,1 @@
-Welcome to the Edu-PreSchool wiki!
+Καλώς ήλθατε στο wiki του Edu-PreSchool.
