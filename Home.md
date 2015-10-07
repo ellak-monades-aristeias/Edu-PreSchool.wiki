@@ -1,3 +1,4 @@
+<p align="center">
 <img src="https://cloud.githubusercontent.com/assets/5394554/10328446/50bfd3ce-6cbd-11e5-8d76-bee3402b8a9b.png"/>
 </p>
 Καλώς ήλθατε στο wiki του Edu-PreSchool.
